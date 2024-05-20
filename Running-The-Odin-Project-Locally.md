@@ -30,7 +30,7 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
 TOP uses the [dotenv](https://github.com/bkeepers/dotenv) gem to manage secrets. We will need to make a copy of the `env.sample` file (name it `.env`) and add all our secrets to the new file.
 
 ```bash
-$ cp env.sample .env
+cp env.sample .env
 ```
 
 Then edit the newly created `.env` file to include your Postgres Username and Password.
@@ -48,7 +48,7 @@ POSTGRES_PASSWORD: 'your-password-here'
 Next, install the project's gems:
 
 ```
-$ bundle install
+bundle install
 ```
 
 **Note: If you are using **Postgres.App**, you may encounter an error installing the `pg` gem. This is likely due to a PATH issue where your pg_config is unable to be found. If you receive an error stating that this gem was not installed, you will need to run the following.**
@@ -74,7 +74,7 @@ rbenv local 3.2.2
 These JavaScript modules (npm packages) are required by [Webpacker](https://github.com/rails/webpacker):
 
 ```
-$ yarn install
+yarn install
 ```
 
 **Note: If you get an error about yarn and are on a flavor of Ubuntu, follow the steps outlined in [how to install yarn on Ubuntu](https://linuxize.com/post/how-to-install-yarn-on-ubuntu-18-04/) to install yarn on your machine. Once that's done, run the command Rails suggests and try re-running the above commands.**
@@ -84,9 +84,9 @@ $ yarn install
 When bundle and yarn have finished installing everything, it's time to get the TOP database set up. To create the database and load the schema:
 
 ```
-$ rails db:create
-$ rails db:environment:set RAILS_ENV=development
-$ rails db:schema:load
+rails db:create
+rails db:environment:set RAILS_ENV=development
+rails db:schema:load
 ```
 
 ## Get a Github API Token
@@ -110,7 +110,7 @@ You can now run all the tests, they should all be green
 To run the rspec unit tests:
 
 ```
-$ rspec
+rspec
 ```
 
 **Note: If you get an error stating `Cliver::Dependency::NotFound` and `Could not find an executable` and don't have Google Chrome installed, try installing Chrome.**
@@ -122,25 +122,25 @@ $ rspec
 Next you need to seed the database with the course and lesson data:
 
 ```
-$ rails db:seed
+rails db:seed
 ```
 
 We pull in the lesson content from the Odin [curriculum repository](https://github.com/TheOdinProject/curriculum) on Github. We have created a rake task to do this easily:
 
 ```bash
-$ rails curriculum:update_content
+rails curriculum:update_content
 ```
 
 ## Start the Server
 First install foreman:
 ```bash
-$ gem install foreman
+gem install foreman
 ```
 
 You can now run the app on your local machine. First, start the server:
 
 ```bash
-$ foreman start
+foreman start
 ```
 
 Then visit [http://localhost:3000](http://localhost:3000) to view TOP in your browser!

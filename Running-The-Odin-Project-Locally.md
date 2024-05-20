@@ -132,15 +132,10 @@ rails curriculum:update_content
 ```
 
 ## Start the Server
-First install foreman:
-```bash
-gem install foreman
-```
-
 You can now run the app on your local machine. First, start the server:
 
 ```bash
-foreman start
+bin/dev
 ```
 
 Then visit [http://localhost:3000](http://localhost:3000) to view TOP in your browser!

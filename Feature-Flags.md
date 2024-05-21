@@ -38,7 +38,7 @@ As mentioned previously, feature flags are disabled by default. You need to manu
 
 On your local environment, do the following:
 1. Log in using our dummy admin account
-    - email: admin@odin.com
+    - email: tester@odin.com
     - password: password
 2. Visit http://localhost:3000/admin
 3. Hover over the user icon in the top right hand corner of the navbar and click "FEATURE FLAGS" on the dropdown that appears

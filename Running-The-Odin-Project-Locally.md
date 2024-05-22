@@ -52,7 +52,8 @@ Next, install the project's gems:
 bundle install
 ```
 
-**Note: If you are using **Postgres.App**, you may encounter an error installing the `pg` gem. This is likely due to a PATH issue where your pg_config is unable to be found. If you receive an error stating that this gem was not installed, you will need to run the following.**
+> [!NOTE]
+> If you are using **Postgres.App**, you may encounter an error installing the `pg` gem. This is likely due to a PATH issue where your pg_config is unable to be found. If you receive an error stating that this gem was not installed, you will need to run the following.
 
 ```bash
 find /Applications -name pg_config
@@ -64,7 +65,8 @@ Then save the path it returns, and then run:
 gem install pg -- --with-pg-config=YOUR_PATH_HERE
 ```
 
-**Note: If `bundle install` doesn't work and you get a "rbenv version" error of some kind, try running the following command to set your Ruby version in the project.**
+> [!NOTE]
+> If `bundle install` doesn't work and you get a "rbenv version" error of some kind, try running the following command to set your Ruby version in the project.
 
 ```bash
 rbenv local 3.2.2
@@ -112,9 +114,11 @@ To run the rspec unit tests:
 rspec
 ```
 
-**Note: If you get an error stating `Cliver::Dependency::NotFound` and `Could not find an executable` and don't have Google Chrome installed, try installing Chrome.**
+> [!NOTE]
+> If you get an error stating `Cliver::Dependency::NotFound` and `Could not find an executable` and don't have Google Chrome installed, try installing Chrome.
 
-**Note: If ALL of your tests fail, check to make sure `bundle install` completed without error. You may need to allocate more space to your partition.**
+> [!NOTE]
+> If ALL of your tests fail, check to make sure `bundle install` completed without error. You may need to allocate more space to your partition.
 
 ## Seed the Database and Populate the Lesson Content
 

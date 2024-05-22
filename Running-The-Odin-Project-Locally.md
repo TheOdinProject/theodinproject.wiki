@@ -20,6 +20,7 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
 ## Initial Installations
 
 * Install Ruby by following the instructions in our [Installing Ruby](https://www.theodinproject.com/lessons/ruby-installing-ruby) lesson.
+* Install NodeJS by following the instructions in our [Installing NodeJS](https://www.theodinproject.com/lessons/foundations-installing-node-js) lesson.
 * Install Rails by following steps 1.1 and 1.2 in [your first Rails app](https://www.theodinproject.com/lessons/ruby-on-rails-installing-rails#your-first-rails-app) from our Installing Rails project.
 * Follow the instructions from one of the following operating system specific guides:
     * [Linux Installation Guide](https://github.com/TheOdinProject/theodinproject/wiki/Linux-Installation-Guide)
@@ -76,8 +77,6 @@ These JavaScript modules (npm packages) are required by [Webpacker](https://gith
 ```
 yarn install
 ```
-
-**Note: If you get an error about yarn and are on a flavor of Ubuntu, follow the steps outlined in [how to install yarn on Ubuntu](https://linuxize.com/post/how-to-install-yarn-on-ubuntu-18-04/) to install yarn on your machine. Once that's done, run the command Rails suggests and try re-running the above commands.**
 
 ## Create the Database
 

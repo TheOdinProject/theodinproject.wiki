@@ -141,7 +141,12 @@ You can now run the app on your local machine. First, start the server:
 bin/dev
 ```
 
-Then visit [http://localhost:3000](http://localhost:3000) to view TOP in your browser!
+This command will run the processes listed in the `Procfile.dev` file. This includes the Rails server, a background worker for processing async jobs, and "watch" scripts for webpacker and CSS bundling. The watch scripts will allow you to make edits to the app's JS and CSS files and have those changes take effect without having to rerun `bin/dev`.
+
+After running `bin/dev`, visit [http://localhost:3000](http://localhost:3000) to view TOP in your browser!
+
+> [!NOTE]
+> You may be used to tools like nodemon that allow for hot reloads. There is not currently a solution for this configured for this app. So while your changes will immediately update the app's code, you'll have to manually refresh your browser to see the effect of your changes.
 
 ## Optional Steps
 

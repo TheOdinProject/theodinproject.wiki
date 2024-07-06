@@ -1,14 +1,5 @@
 Feature flags allow us to enable/disable features on the site.
 
-### Adding a feature flag
-To add a feature flag, use this code:
-
-```ruby
-Feature.enabled?(:my_feature)
-```
-
-When this code is executed, a new feature will be added to Flipper, the library we use for feature flags. The feature will be disabled by default.
-
 ### Using Feature flags
 
 Feature flags can be used anywhere, but you'll find yourself mostly using them in controllers and views.
@@ -18,7 +9,7 @@ Controller example:
 ```ruby
 class MyController < ApplicationController
   def show
-   if Feature.enabled?(:my_feature)
+   if Feature.enabled?(:my_feature, current_user)
      # do something
    else
      redirect_to home_path, notice: "Feature not enabled"
@@ -28,13 +19,13 @@ end
 
 View example:
 ```erb
-<% if Feature.enabled?(:my_feature) do %>
+<% if Feature.enabled?(:my_feature, current_user) do %>
   <p>My feature is enabled!</p>
 <% end %>
 ```
 
 ### Enabling/Disabling
-As mentioned previously, feature flags are disabled by default. You need to manually enable them though the admin section of the site.
+Feature flags are disabled by default. You need to manually enable them though the admin section of the site.
 
 On your local environment, do the following:
 1. Log in using our dummy admin account

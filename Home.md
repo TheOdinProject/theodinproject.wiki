@@ -15,6 +15,9 @@ We abide by a [code of conduct](https://github.com/TheOdinProject/.github/blob/m
 * [Adding a Course](https://github.com/TheOdinProject/theodinproject/wiki/Adding-a-Course)
 * [Adding a Path](https://github.com/TheOdinProject/theodinproject/wiki/Adding-a-Path)
 
+## Working with Kramdown
+* [Working with Kramdown](https://github.com/TheOdinProject/theodinproject/wiki/Working-with-Kramdown)
+
 ## Trouble shooting
 [Troubleshooting Production](https://github.com/TheOdinProject/theodinproject/wiki/Troubleshooting-Production)
 

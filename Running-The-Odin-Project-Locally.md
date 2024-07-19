@@ -67,10 +67,11 @@ gem install pg -- --with-pg-config=YOUR_PATH_HERE
 
 > [!NOTE]
 > If `bundle install` doesn't work and you get a "rbenv version" error of some kind, try running the following command to set your Ruby version in the project.
-
-```bash
-rbenv local 3.2.2
-```
+>
+> ```bash
+> rbenv local x.x.x
+> ```
+> Where `x.x.x` is replaced by the version number named in the [`.ruby-version` file in the app's root](https://github.com/TheOdinProject/theodinproject/blob/main/.ruby-version).
 
 ## Install JavaScript Modules 
 

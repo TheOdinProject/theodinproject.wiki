@@ -75,7 +75,7 @@ gem install pg -- --with-pg-config=YOUR_PATH_HERE
 
 ## Install JavaScript Modules 
 
-These JavaScript modules (npm packages) are required by [Webpacker](https://github.com/rails/webpacker):
+These JavaScript modules (npm packages) are required by [esbuild](https://esbuild.github.io/):
 
 ```
 yarn install
@@ -142,7 +142,7 @@ You can now run the app on your local machine. First, start the server:
 bin/dev
 ```
 
-This command will run the processes listed in the `Procfile.dev` file. This includes the Rails server, a background worker for processing async jobs, and "watch" scripts for webpacker and CSS bundling. The watch scripts will allow you to make edits to the app's JS and CSS files and have those changes take effect without having to rerun `bin/dev`.
+This command will run the processes listed in the `Procfile.dev` file. This includes the Rails server, a background worker for processing async jobs, and "watch" scripts for esbuild and CSS bundling. The watch scripts will allow you to make edits to the app's JS and CSS files and have those changes take effect without having to rerun `bin/dev`.
 
 After running `bin/dev`, visit [http://localhost:3000](http://localhost:3000) to view TOP in your browser!
 

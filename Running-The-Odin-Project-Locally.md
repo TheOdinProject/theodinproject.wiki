@@ -112,7 +112,7 @@ You can now run all the tests, they should all be green
 To run the rspec unit tests:
 
 ```
-rspec
+bin/rspec
 ```
 
 > [!NOTE]

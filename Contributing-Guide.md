@@ -51,7 +51,7 @@ If you would like to propose a change that is not covered in an open issue, plea
     ```
  
     ```
-    $ yarn eslint
+    $ yarn lint
     ```
 
     ```

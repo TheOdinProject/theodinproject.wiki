@@ -1,6 +1,6 @@
 # Running TOP Locally
 
-This page assumes that you have already forked and cloned [The Odin Project](https://github.com/TheOdinProject/theodinproject) (TOP) repo. If you have not, follow the instructions for [setting up a local clone](https://github.com/TheOdinProject/theodinproject/blob/main/CONTRIBUTING.md#setting-up-your-local-clone) from our contributing guide before continuing.
+This page assumes that you have already forked and cloned [The Odin Project](https://github.com/TheOdinProject/theodinproject) (TOP) repo. If you have not, follow the instructions for [setting up a local clone](https://github.com/TheOdinProject/.github/blob/main/CONTRIBUTING.md#setting-up-your-local-clone) from our contributing guide before continuing.
 
 ## Table of Contents
 

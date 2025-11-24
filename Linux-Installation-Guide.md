@@ -49,7 +49,7 @@ $ sudo -i -u postgres psql
 ```
 # Check that the user was created with:
 postgres=# \du
-# If you want to add a password to the role you created, run:
+# Add a password to the role you created:
 postgres=# \password yourusername
 # Type \q to quit
 ```

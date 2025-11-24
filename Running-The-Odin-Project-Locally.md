@@ -28,7 +28,7 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
 
 ## Set Up DotEnv
 
-TOP uses the [dotenv](https://github.com/bkeepers/dotenv) gem to manage secrets. We will need to make a copy of the `env.sample` file (name it `.env`) and add all our secrets to the new file.
+TOP uses the [dotenv](https://github.com/bkeepers/dotenv) gem to manage secrets. In the repo root, we will need to make a copy of the `env.sample` file (name it `.env`) and add all our secrets to the new file.
 
 ```bash
 cp env.sample .env

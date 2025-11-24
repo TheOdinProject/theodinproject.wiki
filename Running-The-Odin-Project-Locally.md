@@ -34,7 +34,7 @@ TOP uses the [dotenv](https://github.com/bkeepers/dotenv) gem to manage secrets.
 cp env.sample .env
 ```
 
-Then edit the newly created `.env` file to include your Postgres Username and Password.
+Then edit the newly created `.env` file to include your Postgres username and password (you will have set this in the OS-specific initial installation guides):
 
 ```yaml
 #------------------------#

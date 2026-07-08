@@ -1,6 +1,6 @@
 ### Adding a New Lesson
 
-#### 1. Adding the Lessons Attributes
+#### 1. Add the Lesson Attributes
 
 1. Go to `db/fixtures/lessons` and choose the appropriate file that the lesson should go in.
 1. Add the new lesson's attributes to the bottom of the list.
@@ -24,7 +24,7 @@ If adding a project, make sure `is_project` is set to `true`. Projects should al
 - `accepts_submission`
 - `previewable`
 
-#### 2. Add the Lesson to a Course.
+#### 2. Add the Lesson to a Course
 
 1. First find the path you want to add the lesson to in `db/fixtures/paths/`
 1. Next find the course in that path you want the lesson to appear in `db/fixtures/paths/<selected_path>/courses/`

@@ -2,7 +2,7 @@
 
 #### 1. Add the Lesson Attributes
 
-1. Go to `db/fixtures/lessons` and choose the appropriate file that the lesson should go in.
+1. Go to [`db/fixtures/lessons`](https://github.com/TheOdinProject/theodinproject/tree/main/db/fixtures/lessons) and choose the appropriate file that the lesson should go in.
 1. Add the new lesson's attributes to the bottom of the list.
 
 > [!Important]

@@ -5,8 +5,9 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
 ## Table of Contents
 
 * [Initial Installations](#initial-installations)
+* [OS-Specific Installations](#os-specific-installations)
 * [Set Up DotEnv](#set-up-dotenv)
-* [Instal Gems and Migrate the Database](#install-gems-and-migrate-the-database)
+* [Install Gems and Migrate the Database](#install-gems-and-migrate-the-database)
 * [Install JavaScript Modules](#install-javascript-modules)
 * [Create the Database](#create-the-database)
 * [Get a GitHub API Token](#get-a-github-api-token)
@@ -19,12 +20,32 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
 
 ## Initial Installations
 
-* Install Ruby by following the instructions in our [Installing Ruby](https://www.theodinproject.com/lessons/ruby-installing-ruby) lesson.
-* Install NodeJS by following the instructions in our [Installing NodeJS](https://www.theodinproject.com/lessons/foundations-installing-node-js) lesson.
-* Install Rails by following steps 1.1 and 1.2 in [your first Rails app](https://www.theodinproject.com/lessons/ruby-on-rails-installing-rails#your-first-rails-app) from our Installing Rails project.
-* Follow the instructions from one of the following operating system specific guides:
-    * [Linux Installation Guide](https://github.com/TheOdinProject/theodinproject/wiki/Linux-Installation-Guide)
-    * [Mac Installation Guide](https://github.com/TheOdinProject/theodinproject/wiki/OSX-Installation-Guide)
+1. Install Ruby by following the instructions in our [Installing Ruby](https://www.theodinproject.com/lessons/ruby-installing-ruby) lesson.
+1. Install Node.js by following the instructions in our [Installing Node.js](https://www.theodinproject.com/lessons/foundations-installing-node-js) lesson.
+1. Install Ruby on Rails by running:
+
+   ```bash
+   gem install rails
+   ```
+
+   You can check if everything went well by restarting your terminal then running:
+
+   ```bash
+   rails -v
+   ```
+
+   This should display the version of Rails installed on your system indicating the installation went smoothly.
+
+1. Use npm to [install Yarn Classic](https://classic.yarnpkg.com/en/docs/install).
+
+## OS-Specific Installations
+
+Follow the instructions from one of the following operating system specific guides:
+
+* [Linux Installation Guide](https://github.com/TheOdinProject/theodinproject/wiki/Linux-Installation-Guide)
+* [Mac Installation Guide](https://github.com/TheOdinProject/theodinproject/wiki/OSX-Installation-Guide)
+
+When done, continue to the next step.
 
 ## Set Up DotEnv
 

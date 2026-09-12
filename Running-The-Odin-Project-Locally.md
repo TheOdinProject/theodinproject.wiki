@@ -14,7 +14,7 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
 * [Seed the Database and Populate the Lesson Content](#seed-the-database-and-populate-the-lesson-content)
 * [Start the Server](#start-the-server)
 * [Optional Steps](#optional-steps)
-    * [Github OAuth](#github-oauth)
+    * [GitHub OAuth](#github-oauth)
     * [Google OAuth](#google-oauth)
 
 ## Initial Installations
@@ -91,16 +91,16 @@ rails db:environment:set RAILS_ENV=development
 rails db:schema:load
 ```
 
-## Get a Github API Token
+## Get a GitHub API Token
 
-You will need a Github API Token when running TOP locally to update the curriculum. Without the token you will encouter rate-limiting errors and won't be able to create all the lessons.
+You will need a GitHub API Token when running TOP locally to update the curriculum. Without the token you will encounter rate-limiting errors and won't be able to create all the lessons.
 
-You can obtain an API Token by going to [personal access tokens](https://github.com/settings/tokens) in your Github user account settings and click the "generate new token" button. This will bring you to a new page. Give your token a description in the box provided, Something like "Odin " will do. Once that is done click the "generate token" button at the bottom of the page. The token highlighted in green is your new Github API token.
+You can obtain an API Token by going to [personal access tokens](https://github.com/settings/tokens) in your GitHub user account settings and click the "Generate new token" button and selecting "Generate new token (classic)". This will bring you to a new page. Give your token a description in the box provided, something like "Local TOP" will do. Make sure it expires, as anything longer than 365 days will be rejected. You do not need to select any scope check boxes. Once that is done click the "generate token" button at the bottom of the page. The token highlighted in green is your new GitHub API token.
 
-Copy your Github API token and edit your `.env` file with the content below, making sure to paste your API token in place of `<your api token here>`. Note that the `APP_ID` and `SECRET` are commented out. These are used in production and are not needed locally.
+Copy your GitHub API token and edit your `.env` file with the content below, making sure to paste your API token in place of `<your API token here>`. Note that the `APP_ID` and `SECRET` are commented out. These are used in production and are not needed locally.
 
 ```
-GITHUB_API_TOKEN: <your api token here>
+GITHUB_API_TOKEN: <your API token here>
 #GITHUB_APP_ID: 1234
 #GITHUB_SECRET: 1234
 ```
@@ -151,10 +151,10 @@ After running `bin/dev`, visit [http://localhost:3000](http://localhost:3000) to
 
 ## Optional Steps
 
-### Github OAuth
-We allow users to create an account on the site with Github OAuth. To get this feature working locally follow the instructions in this section.
+### GitHub OAuth
+We allow users to create an account on the site with GitHub OAuth. To get this feature working locally follow the instructions in this section.
 
-Go to [OAuth Applications](https://github.com/settings/developers) in your Github user account settings and click the "register a new application" button.
+Go to [OAuth Applications](https://github.com/settings/developers) in your GitHub user account settings and click the "register a new application" button.
 
 Fill in the form fields with the following:
 

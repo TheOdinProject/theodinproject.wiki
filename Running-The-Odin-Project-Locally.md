@@ -95,7 +95,7 @@ rails db:schema:load
 
 You will need a GitHub API Token when running TOP locally to update the curriculum. Without the token you will encounter rate-limiting errors and won't be able to create all the lessons.
 
-You can obtain an API Token by going to [personal access tokens](https://github.com/settings/tokens) in your GitHub user account settings and click the "Generate new token" button and selecting "Generate new token (classic)". This will bring you to a new page. Give your token a description in the box provided, something like "Local TOP" will do. Make sure it expires, as anything longer than 365 days will be rejected. You do not need to select any scope check boxes. Once that is done click the "generate token" button at the bottom of the page. The token highlighted in green is your new GitHub API token.
+You can obtain an API Token by going to [personal access tokens](https://github.com/settings/tokens) in your GitHub user account settings and click the "Generate new token" button and selecting either Fine-grained or Classic. This will bring you to a new page. Give your token a description in the box provided, something like "Local TOP" will do. Make sure it expires, as anything longer than 365 days will be rejected. You do not need to select any scopes if you have the option.. Once that is done click the "generate token" button at the bottom of the page. The token highlighted in green is your new GitHub API token.
 
 Copy your GitHub API token and edit your `.env` file with the content below, making sure to paste your API token in place of `<your API token here>`. Note that the `APP_ID` and `SECRET` are commented out. These are used in production and are not needed locally.
 

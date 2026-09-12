@@ -21,7 +21,7 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
 ## Initial Installations
 
 1. Install Ruby by following the instructions in our [Installing Ruby](https://www.theodinproject.com/lessons/ruby-installing-ruby) lesson.
-1. Install Node.js by following the instructions in our [Installing Node.js](https://www.theodinproject.com/lessons/foundations-installing-node-js) lesson.
+1. Install Node.js and npm by following the instructions in our [Installing Node.js](https://www.theodinproject.com/lessons/foundations-installing-node-js) lesson.
 1. Install Ruby on Rails by running:
 
    ```bash

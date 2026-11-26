@@ -42,7 +42,13 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
    npm install -g corepack
    ```
 
-   Then run `yarn` which will prompt you to download and install the version of Yarn required for this codebase.
+   Then run
+
+   ```bash
+   yarn
+   ```
+
+   which will prompt you to download and install the version of Yarn required for this codebase.
 
 ## OS-Specific Installations
 

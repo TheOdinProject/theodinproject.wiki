@@ -36,7 +36,13 @@ This page assumes that you have already forked and cloned [The Odin Project](htt
 
    This should display the version of Rails installed on your system indicating the installation went smoothly.
 
-1. Use npm to [install Yarn Classic](https://classic.yarnpkg.com/en/docs/install).
+1. Use npm to install Yarn via Corepack:
+
+   ```bash
+   npm install -g corepack
+   ```
+
+   Then run `yarn` which will prompt you to download and install the version of Yarn required for this codebase.
 
 ## OS-Specific Installations
 
@@ -96,7 +102,7 @@ gem install pg -- --with-pg-config=YOUR_PATH_HERE
 
 ## Install JavaScript Modules 
 
-These JavaScript modules (npm packages) are required by [esbuild](https://esbuild.github.io/):
+Several JavaScript modules (npm packages) are required by [esbuild](https://esbuild.github.io/). Ensure they are all installed via:
 
 ```
 yarn install
